@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cavalheiros & Co. | Barbearia Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Cavalheiros<span>&Co.</span></a>
+            <ul class="nav__list">
+                <li class="nav__item"><a href="#home" class="nav__link">Início</a></li>
+                <li class="nav__item"><a href="#sobre" class="nav__link">Sobre Nós</a></li>
+                <li class="nav__item"><a href="#servicos" class="nav__link">Serviços</a></li>
+                <li class="nav__item"><a href="#galeria" class="nav__link">Galeria</a></li>
+                <li class="nav__item"><a href="#contato" class="nav__link btn-primary">Agendar</a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero__content container reveal">
+                <h1 class="hero__title">Tradição, Estilo e <br><span>Excelência.</span></h1>
+                <p class="hero__description">Experimente o mais alto padrão em cuidados masculinos. Onde a barbearia clássica encontra a sofisticação contemporânea.</p>
+                <a href="#contato" class="btn-primary btn-large">Agende seu Horário</a>
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="container about__grid reveal">
+                <div class="about__data">
+                    <h2 class="section-title">Nossa História</h2>
+                    <p>Fundada com a missão de resgatar o prestígio das barbearias clássicas, a Cavalheiros & Co. é mais do que um espaço para cortes de cabelo. É um refúgio para o homem moderno.</p>
+                    <p>Nossos mestres barbeiros combinam técnicas tradicionais com tendências atuais, garantindo um atendimento personalizado em um ambiente de puro requinte.</p>
+                </div>
+                <div class="about__image">
+                    </div>
+            </div>
+        </section>
+
+        <section class="services section" id="servicos">
+            <div class="container reveal">
+                <h2 class="section-title text-center">Nossos Serviços</h2>
+                <div class="services__grid" id="services-container">
+                    </div>
+            </div>
+        </section>
+
+        <section class="gallery section" id="galeria">
+            <div class="container reveal">
+                <h2 class="section-title text-center">Nossa Arte</h2>
+                <div class="gallery__grid" id="gallery-container">
+                    </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container contact__grid reveal">
+                <div class="contact__info">
+                    <h2 class="section-title">Agende sua Experiência</h2>
+                    <p>Preencha os dados e garanta seu horário com nossos especialistas.</p>
+                    <ul class="contact__details">
+                        <li> Av. Paulista, 1500 - Jardins, SP ( Endereço ilustrativo )</li>
+                        <li> (11) 99999-9999 (Número de telefone ilustrativo )</li>
+                        <li> Ter - Sáb: 09:00 às 20:00</li>
+                    </ul>
+                </div>
+                <form class="contact__form" id="booking-form">
+                    <div class="form__group">
+                        <input type="text" id="name" class="form__input" placeholder="Seu Nome" required>
+                        <span class="form__error">Nome inválido</span>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" id="phone" class="form__input" placeholder="Seu WhatsApp" required>
+                        <span class="form__error">Telefone inválido</span>
+                    </div>
+                    <div class="form__group">
+                        <select id="service" class="form__input" required>
+                            <option value="" disabled selected>Escolha o Serviço</option>
+                            <option value="corte">Corte Moderno</option>
+                            <option value="barba">Barba Tradicional</option>
+                            <option value="combo">Combo Cavalheiro (Corte + Barba)</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <input type="datetime-local" id="date" class="form__input" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Confirmar Agendamento</button>
+                    <div id="form-success" class="form__success hidden">Agendamento solicitado com sucesso!</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Cavalheiros & Co. </p>
+        </div>
+    </footer>
+
+    <a href="#" class="scrollup" id="scroll-up">↑</a>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox__close" id="lightbox-close">&times;</span>
+        <img src="" alt="" class="lightbox__img" id="lightbox-img">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
